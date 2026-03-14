@@ -1538,8 +1538,9 @@ const App: React.FC = () => {
           © 2024 TravelEase. All rights reserved.
         </div>
       </footer>
+      <div></div>
     </div>
   );
 };
 
-export default App; 
+export default App;   
